@@ -1,0 +1,8 @@
+obj/
+**.user
+**.suo
+**.bak
+TestResults/
+artifacts/
+publish/
+.vs/
